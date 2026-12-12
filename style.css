@@ -67,7 +67,6 @@ img {
     max-width: 100%;
     height: auto;
 }
-/* スマートフォン向け */
 @media screen and (max-width: 600px) {
     body {
         padding: 12px;
@@ -80,14 +79,12 @@ img {
         line-height: 1.9;
     }
 }
-/* タブレット向け */
 @media screen and (min-width: 601px)
 and (max-width: 1024px) {
     body {
         padding: 30px;
     }
 }
-/* パソコン向け */
 @media screen and (min-width: 1025px) {
     body {
         padding: 40px;
