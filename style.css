@@ -62,7 +62,6 @@ body {
     color: white;
     font-family: serif;
 }
-/* 画像を画面幅に合わせる */
 img {
     max-width: 100%;
     height: auto;
